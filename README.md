@@ -17,7 +17,7 @@ A 10-floor virtual tower where 30 AI agents run your company — from strategy t
 ### Links
 
 - 🐦 [@_yholdings](https://x.com/_yholdings)
-- 🌐 [Live Demo](https://y-company-sigma.vercel.app)
+- 🌐 [Live Demo](https://y-company-oss.vercel.app)
 
 ---
 
